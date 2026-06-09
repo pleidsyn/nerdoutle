@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>NerdOutle</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="grid.png" type="image/svg+xml">
+  <meta charset="utf-8">
+</head>
+<body>
+
+<img src="nerdoutle.png" alt="NERDOUTLE" class="title-logo">
+
+<!-- top banner for win or lose messages -->
+<div id="banner" class="banner hidden" aria-hidden="true"></div>
+
+<div id="board">
+  <!-- 6 rows x 7 columns -->
+  <div class="row">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+  </div>
+  <div class="row">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+  </div>
+  <div class="row">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+  </div>
+  <div class="row">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+  </div>
+  <div class="row">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+  </div>
+  <div class="row">
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+    <div class="tile"></div>
+  </div>
+</div>
+
+<!-- On-screen keyboard (visible) placed directly under the board -->
+
+<!-- Title splash / landing page -->
+<div id="splash" class="splash">
+  <div class="splash-card">
+    <img src="grid.png" alt="logo" class="splash-logo">
+    <h1><img src="nerdoutle.png" alt="NERDOUTLE" class="title-logo"></h1>
+    <p class="subtitle">Guess the random 7-letter word in 6 tries.</p>
+    <button id="playBtn" class="play">Play</button>
+    <div class="splash-meta">
+      <div class="splash-date">June 8, 2026</div>
+      <div class="splash-number">No. 67</div>
+    </div>
+  </div>
+</div>
+
+<!-- On-screen keyboard (visible) -->
+<div id="keyboard" class="keyboard" aria-hidden="false"></div>
+
+<div id="message" aria-live="polite"></div>
+
+<!-- How to play modal -->
+<div id="howModal" class="modal hidden" role="dialog" aria-hidden="true">
+  <div class="modal-content">
+    <h2>How to play</h2>
+    <p>Guess the WORDLE in 6 tries. Each guess must be a valid 7-letter word. After each guess, the color of the tiles will change to show how close your guess was to the word.</p>
+    <ul>
+      <li><strong>Green</strong> — correct letter in the correct spot.</li>
+      <li><strong>Yellow</strong> — correct letter in the wrong spot.</li>
+      <li><strong>Gray</strong> — letter not in the word.</li>
+    </ul>
+    <button id="closeHow">Got it</button>
+  </div>
+</div>
+
+<footer>
+  <p>Puzzle: #67 &nbsp;|&nbsp; Current streak: 666 &nbsp;|&nbsp; Players today: 69,420</p>
+</footer>
+<h6>ash was here lul</h6>
+<script src="script.js"></script>
+</body>
+</html>
